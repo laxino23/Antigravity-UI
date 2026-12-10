@@ -1,0 +1,124 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 220" width="200" height="220">
+  <defs>
+    <!-- Soft plush velvet gradients -->
+    <radialGradient id="plushSilver" cx="42%" cy="32%" r="65%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="52%" stop-color="#e9edf4"/>
+      <stop offset="86%" stop-color="#c9d2e0"/>
+      <stop offset="100%" stop-color="#aeb9cb"/>
+    </radialGradient>
+    <radialGradient id="plushSilverDark" cx="40%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#e3e9f2"/>
+      <stop offset="65%" stop-color="#bac5d6"/>
+      <stop offset="100%" stop-color="#96a3b8"/>
+    </radialGradient>
+    <radialGradient id="plushRed" cx="40%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#ff5e6c"/>
+      <stop offset="55%" stop-color="#e1283c"/>
+      <stop offset="100%" stop-color="#ac1428"/>
+    </radialGradient>
+    <radialGradient id="plushEye" cx="40%" cy="35%" r="65%">
+      <stop offset="0%" stop-color="#fffce0"/>
+      <stop offset="48%" stop-color="#ffe14d"/>
+      <stop offset="88%" stop-color="#f5aa0a"/>
+      <stop offset="100%" stop-color="#d68400"/>
+    </radialGradient>
+    <radialGradient id="plushTimer" cx="38%" cy="32%" r="68%">
+      <stop offset="0%" stop-color="#e0f9ff"/>
+      <stop offset="42%" stop-color="#4fd4ff"/>
+      <stop offset="85%" stop-color="#0284c7"/>
+      <stop offset="100%" stop-color="#0369a1"/>
+    </radialGradient>
+    <radialGradient id="plushTimerDim" cx="40%" cy="35%" r="65%">
+      <stop offset="0%" stop-color="#c7edff"/>
+      <stop offset="60%" stop-color="#38bdf8" stop-opacity="0.78"/>
+      <stop offset="100%" stop-color="#0284c7" stop-opacity="0.82"/>
+    </radialGradient>
+    <radialGradient id="speciumGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.98"/>
+      <stop offset="28%" stop-color="#7dd3fc" stop-opacity="0.85"/>
+      <stop offset="65%" stop-color="#38bdf8" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="softPlushShadow" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="3" stdDeviation="2.5" flood-color="#0f172a" flood-opacity="0.22"/>
+    </filter>
+    <filter id="eyeGlow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="1.8" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs><g filter="url(#softPlushShadow)">
+  <g transform="translate(0, 0) rotate(0 100 162)">
+    <!-- Legs (behind torso) -->
+    <rect x="73" y="182" width="21" height="26" rx="10.5" fill="url(#plushSilver)" stroke="#8896ad" stroke-width="1.6"/>
+                <path d="M 73 196 Q 83.5 200 94 196 L 94 202 Q 83.5 208 73 202 Z" fill="url(#plushRed)" opacity="0.88"/>
+    <rect x="106" y="182" width="21" height="26" rx="10.5" fill="url(#plushSilver)" stroke="#8896ad" stroke-width="1.6"/>
+                 <path d="M 106 196 Q 116.5 200 127 196 L 127 202 Q 116.5 208 106 202 Z" fill="url(#plushRed)" opacity="0.88"/>
+
+    <!-- Stubby chubby plush torso -->
+    <path d="M 66 132 Q 62 178 76 190 Q 100 196 124 190 Q 138 178 134 132 Q 116 124 100 124 Q 84 124 66 132 Z"
+          fill="url(#plushRed)" stroke="#921324" stroke-width="1.8"/>
+
+    <!-- Classic silver chest & shoulder plush markings -->
+    <path d="M 68 133 Q 82 145 86 164 Q 70 164 66 146 Z" fill="url(#plushSilver)" stroke="#8896ad" stroke-width="1.2"/>
+    <path d="M 132 133 Q 118 145 114 164 Q 130 164 134 146 Z" fill="url(#plushSilver)" stroke="#8896ad" stroke-width="1.2"/>
+    <path d="M 73 176 Q 100 183 127 176 Q 124 189 100 192 Q 76 189 73 176 Z" fill="url(#plushSilver)" stroke="#8896ad" stroke-width="1.2"/>
+
+    <!-- Stitched plush belly seam -->
+    <path d="M 100 160 L 100 188" fill="none" stroke="#fca5a5" stroke-width="1" stroke-dasharray="2.8 2.8" opacity="0.5"/>
+
+    <!-- Glowing sky-blue crystal Color Timer -->
+    <circle cx="100" cy="150" r="10.5" fill="url(#plushSilverDark)" stroke="#64748b" stroke-width="1.5"/>
+    <circle cx="100" cy="150" r="7.8" fill="url(#plushTimer)" stroke="#0284c7" stroke-width="1"/>
+    <ellipse cx="97.5" cy="147.2" rx="2.7" ry="1.8" transform="rotate(-25 97.5 147.2)" fill="#ffffff" opacity="0.85"/>
+
+    <!-- Arms -->
+    <g transform="rotate(24 66 140)">
+                  <rect x="48" y="136" width="22" height="32" rx="11" fill="url(#plushRed)" stroke="#921324" stroke-width="1.6"/>
+                  <ellipse cx="59" cy="164" rx="10" ry="8.5" fill="url(#plushSilver)" stroke="#8896ad" stroke-width="1.4"/>
+                </g>
+    <g transform="rotate(-24 134 140)">
+                   <rect x="130" y="136" width="22" height="32" rx="11" fill="url(#plushRed)" stroke="#921324" stroke-width="1.6"/>
+                   <ellipse cx="141" cy="164" rx="10" ry="8.5" fill="url(#plushSilver)" stroke="#8896ad" stroke-width="1.4"/>
+                 </g>
+  </g>
+  <g transform="translate(0, 0) rotate(-3 100 78)">
+    <!-- Plush rounded side ears -->
+    <rect x="26" y="68" width="16" height="30" rx="8" fill="url(#plushSilverDark)" stroke="#7c8aa1" stroke-width="1.6"/>
+    <rect x="158" y="68" width="16" height="30" rx="8" fill="url(#plushSilverDark)" stroke="#7c8aa1" stroke-width="1.6"/>
+
+    <!-- Super-oversized round plush head -->
+    <ellipse cx="100" cy="80" rx="64" ry="56" fill="url(#plushSilver)" stroke="#8896ad" stroke-width="2"/>
+
+    <!-- Plush red cheek/temple pattern accents -->
+    <path d="M 43 96 Q 55 123 76 130 Q 54 118 46 95 Z" fill="url(#plushRed)" opacity="0.92"/>
+    <path d="M 157 96 Q 145 123 124 130 Q 146 118 154 95 Z" fill="url(#plushRed)" opacity="0.92"/>
+
+    <!-- Subtle stitched center plush seam -->
+    <path d="M 100 30 L 100 132" fill="none" stroke="#9aa7bd" stroke-width="1.1" stroke-dasharray="3.2 3.2" opacity="0.55"/>
+
+    <!-- Iconic silver plush head crest fin -->
+    <path d="M 90 46 Q 91 13 100 10 Q 109 13 110 46 Q 100 50 90 46 Z" fill="url(#plushSilver)" stroke="#8896ad" stroke-width="1.8"/>
+    <path d="M 96 42 Q 97 19 100 15 Q 103 19 104 42 Z" fill="#ffffff" opacity="0.55"/>
+
+    <!-- Soft plush specular highlight on forehead -->
+    <ellipse cx="78" cy="48" rx="18" ry="8" transform="rotate(-16 78 48)" fill="#ffffff" opacity="0.45"/>
+
+    <!-- Eyes & blush -->
+    <g filter="url(#eyeGlow)">
+         <ellipse cx="69" cy="82" rx="16.5" ry="12.5" transform="rotate(14 69 82)" fill="url(#plushEye)" stroke="#b4690e" stroke-width="1.4"/>
+         <ellipse cx="64" cy="77" rx="5.2" ry="3.2" transform="rotate(12 64 77)" fill="#ffffff" opacity="0.82"/>
+         <circle cx="74" cy="86" r="1.8" fill="#ffffff" opacity="0.58"/>
+       </g>
+    <g filter="url(#eyeGlow)">
+         <ellipse cx="131" cy="82" rx="16.5" ry="12.5" transform="rotate(-14 131 82)" fill="url(#plushEye)" stroke="#b4690e" stroke-width="1.4"/>
+         <ellipse cx="126" cy="77" rx="5.2" ry="3.2" transform="rotate(-12 126 77)" fill="#ffffff" opacity="0.82"/>
+         <circle cx="136" cy="86" r="1.8" fill="#ffffff" opacity="0.58"/>
+       </g>
+    <ellipse cx="49" cy="96" rx="8.5" ry="4.5" fill="#fb7185" opacity="0.34"/>
+       <ellipse cx="151" cy="96" rx="8.5" ry="4.5" fill="#fb7185" opacity="0.34"/>
+
+    <!-- Cute subtle plush mouth / chin seam -->
+    <path d="M 91 108 Q 100 113 109 108" fill="none" stroke="#7c8aa1" stroke-width="2.1" stroke-linecap="round"/>
+    <path d="M 96 117 L 104 117" fill="none" stroke="#7c8aa1" stroke-width="1.8" stroke-linecap="round" opacity="0.7"/>
+  </g></g></svg>

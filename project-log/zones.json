@@ -1,0 +1,34 @@
+{
+  "version": 1,
+  "zones": {
+    "theme-engine": {
+      "title": "CDP 主题引擎与样式覆写",
+      "file": "project-log/theme-engine.md",
+      "watch": [
+        "agy-theme-cdp.mjs",
+        "mac-pulse-bridge.css",
+        "agy-theme.sh",
+        "mac-i18n-overrides.json"
+      ],
+      "exclude": [],
+      "summary": "已迁入 Documents/Antigravity UI，切换通用 LaunchAgent 标签与 install-launchd",
+      "fingerprint": "09e3da6beaf034355c84a0bc44a25e74fd58f76c",
+      "files": 4,
+      "checked_at": "2026-12-10T12:23:08+08:00"
+    },
+    "assets-build": {
+      "title": "融合资产与构建脚本",
+      "file": "project-log/assets-build.md",
+      "watch": [
+        "build-fused-bundle.mjs",
+        "build-ultraman-poses.mjs",
+        "assets"
+      ],
+      "exclude": [],
+      "summary": "含融合 theme.css / renderer.js / 简体词典与姿态资产，可通过 agy-theme.sh build 重建",
+      "fingerprint": "96acd389f3f227dd52471e0ed6e416475385fb12",
+      "files": 11,
+      "checked_at": "2026-12-10T12:23:08+08:00"
+    }
+  }
+}

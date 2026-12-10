@@ -1,0 +1,16 @@
+# Runtime state & logs
+agy-theme-cdp.log
+agy-theme-cdp.pid
+state.json
+user-theme.json
+
+# Upstream cloned vendor repos (re-fetched via ./agy-theme.sh update-assets)
+vendor/
+
+# Project log snapshots
+project-log/.state/
+
+# macOS & editor noise
+.DS_Store
+*.swp
+*.swo
